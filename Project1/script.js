@@ -44,9 +44,10 @@ fetch(url)
       div.style.flexDirection = "row";
       div.style.marginTop = "auto";
       div.style.marginBottom = "25px";
+      div.style.alignItems="center";
 
       let price = document.createElement("p");
-      price.innerText = `Rs. ${Math.ceil(el.price) * 95}/-`;
+      price.innerText = `Rs.${Math.ceil(el.price) * 95}/-`;
       price.style.fontSize = "16px";
       price.style.color = "rgb(39, 42, 231)";
       price.style.textAlign = "center";

@@ -46,10 +46,6 @@ fetch(url)
     rating.style.fontSize = "20px";
     rating.style.marginBottom = "5px";
 
-    let stock = document.createElement("h3");
-    stock.innerText = `Stock : ${product.stock}`;
-    stock.style.fontSize = "20px";
-    stock.style.marginBottom = "5px";
 
     let discount = document.createElement("h3");
     discount.innerText = `Discount : ${Math.floor(product.discountPercentage)}%`;
@@ -120,7 +116,6 @@ fetch(url)
       brand,
       category,
       rating,
-      stock,
       discount,
       price,
       desc,
